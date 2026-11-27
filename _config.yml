@@ -7,12 +7,12 @@ url: "https://Hammed-Oyegoke.github.io"
 baseurl: "/hammed-oyegoke-resume"
 repository: "Hammed-Oyegoke/hammed-oyegoke-resume"
 header:
-  image: "/OIPP.png"
+  image: "/OIPP.PNG"
 
 
 author:
   name   : "Hammed Oyegoke"
-  avatar : "/assets/images/OIPP.JPEG"
+  avatar : "/assets/images/OIPP.PNG"
   bio    : "Economics graduate student at Northern Illinois University."
   location: "DeKalb, Illinois"
   github : Hammed-Oyegoke       # optional: add this line to show a GitHub link
