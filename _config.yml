@@ -1,13 +1,22 @@
 # Configs
 
 title: "Hammed Oyegoke"
-name: "Hammed Oyegoke's Portfolio in Jekyll"
+name: "Hammed Oyegoke's Resume Site"
 email: oyegokehammed@gmail.com
 url: "https://Hammed-Oyegoke.github.io"
-baseurl: "/Resume-Template"
-repository: "Hammed-Oyegoke/Resume-Template"
+baseurl: "/hammed-oyegoke-resume"
+repository: "Hammed-Oyegoke/hammed-oyegoke-resume"
 header:
   image: "/OIP.JPEG"
+
+
+author:
+  name   : "Hammed Oyegoke"
+  avatar : "/assets/images/OIP.JPEG"
+  bio    : "Economics graduate student at Northern Illinois University."
+  location: "DeKalb, Illinois"
+  github : Hammed-Oyegoke       # optional: add this line to show a GitHub link
+  linkedin: hammed-babatunde-oyegoke-8a0532117 # optional: the part of your LinkedIn URL after /in/
 
 include:
   - _pages
