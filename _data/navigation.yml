@@ -3,7 +3,7 @@ main:
   - title: "Home"
     url: /
   - title: "Curriculum Vitae"
-    url: /assets/docs/CV.pdf
+    url: /assets/docs/CV_NIU_2026_Oyegoke_Hammed.pdf
     target: "_blank"
   - title: "Blog Posts"
     url: /portfolio/
