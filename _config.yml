@@ -10,13 +10,7 @@ header:
   #%image: "/OIP.PNG"
 
 
-author:
-  name   : "Hammed Oyegoke"
-  avatar : "/assets/images/OIP.PNG"
-  bio    : "Economics graduate student at Northern Illinois University."
-  location: "DeKalb, Illinois"
-  github : Hammed-Oyegoke       # optional: add this line to show a GitHub link
-  linkedin: hammed-babatunde-oyegoke-8a0532117 # optional: the part of your LinkedIn URL after /in/
+
 
 include:
   - _pages
@@ -47,9 +41,11 @@ minimal_mistakes_skin: "contrast"
 # settings for author profile
 author:
   name   : "Hammed Oyegoke"
-  avatar : "/assets/images/victor-avatar.jpg"
-  bio    : "A graduate students of Economics at Northern Illinois University. Go Huskies!"
+  avatar : "/assets/images/OIP.PNG"
+  bio    : "Economics graduate student at Northern Illinois University."
   location: "DeKalb, Illinois"
+  github : Hammed-Oyegoke       # optional: add this line to show a GitHub link
+  linkedin: hammed-babatunde-oyegoke-8a0532117 # optional: the part of your LinkedIn URL after /in/
 
 
 # # comments by disqus
