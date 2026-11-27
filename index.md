@@ -1,7 +1,7 @@
 ---
 title: ""
 header:
-  image: /assets/images/victor-e-pride.jpg
+  image: /assets/images/OIPP.jpg
 ---
 
 # Welcome
