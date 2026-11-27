@@ -6,7 +6,7 @@ header:
 
 # Welcome
 
-<img src="{{ '/assets/images/OIPP.png' | relative_url }}" alt="Hammed Oyegoke" style="float: right; width: 300px !important; max-width: 40%; height: auto; margin: -45px 20px 20px 30px;">
+<img src="{{ '/assets/images/OIPP.png' | relative_url }}" alt="Hammed Oyegoke" style="float: right; width: 35%; aspect-ratio: 1/1; object-fit: cover; object-position: center 60%; margin: -15px 0 20px 30px; border-radius: 5px;">
 
 
 I am a Ph.D. student in Economics at Northern Illinois University with a background in mathematics and a genuine curiosity about how the economy works.
