@@ -6,16 +6,16 @@ header:
 
 # Welcome
 
-<img src="{{ '/assets/images/victor-e-pride.jpg' | relative_url }}" width="50%" hspace="20" align="right" alt="Victor E. Huskie">
+<img src="{{ '/assets/images/OIPP.jpg' | relative_url }}" width="50%" hspace="20" align="right" alt="Hammed Oyegoke">
 
-I'm Victor E. Huskie, the official costumed mascot of Northern Illinois University.
+I am a Ph.D. student in Economics at Northern Illinois University with a background in mathematics and a genuine curiosity about how the economy works.
 
-I'm especially interested in school spirit, crowd engagement, and anything cardinal and black.
+I enjoy working with data, uncovering patterns that are not immediately obvious, and making informed decisions based on what the evidence reveals. I am particularly interested in using mathematical and econometric tools to understand real-world economic problems and explore practical solutions.
 
 ### Background
 
-You'll find me on the sidelines at Huskie Stadium, courtside at the Convocation Center, and anywhere on campus in DeKalb where Huskies gather. My job is to rally the crowd, welcome new students, and show up for the NIU community, from game days to graduation.
+I am originally from Nigeria and now call Illinois my academic home, having earned my master's degree in Bloomington-Normal and currently pursuing my Ph.D. in DeKalb.
 
-My name says it all: Victor E. Huskie, as in *victory*. Go Huskies!
+Much of my time is spent studying economics, developing new skills, and engaging in conversations about economic and social issues, particularly those related to health and development.
 
-*This is a demo profile for a Jekyll portfolio template. The content is fictional and not an official NIU page.*
+I enjoy learning from people whose experiences and perspectives differ from mine.
