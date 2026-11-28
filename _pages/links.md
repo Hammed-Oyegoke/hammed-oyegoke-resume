@@ -5,7 +5,8 @@ header:
 classes: wide
 permalink: /links/
 ---
+
 # Links
 
-- Northern Illinois University: [niu.edu](https://www.niu.edu)
-- NIU Huskies Athletics: [niuhuskies.com](https://niuhuskies.com)
+- [LinkedIn](https://www.linkedin.com/in/hammed-babatunde-oyegoke-8a0532117/)
+- [GitHub](https://github.com/Hammed-Oyegoke)
