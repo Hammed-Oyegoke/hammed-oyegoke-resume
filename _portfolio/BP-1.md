@@ -1,31 +1,19 @@
-## Prompt
-> ##Write a short post about something you did this week: what happened, what you learned, and what you'd do next time.
->
-> Hi all, meet Hammed, your latest graduate student with great passion for data and everything that data can resolve. My interest travels around every problems that economics can solve and that makes my specialization revolves round Applied Micro-Economics. 
----
+## Building My Academic Website
+
+This week, I worked on creating my personal academic website. As a graduate student in Economics, I wanted a space where I could share my research interests, academic progress, and personal projects.
 
 ## What I did
 
-##This week I led the Huskies out of the tunnel at **Huskie Stadium** for the home opener. It was my first game of the season, so I spent the week rehearsing a new entrance with the NIU cheer team.
-
-I recently obtained my MA degree in Economics at Illinois State University. I have been fortified with the necessary skills that is required to tackle problems beyond the surface. However, my passion for making the world a better place motivated my decision to proceed to having a PH.D in Economics. I would be happy to tell you more when we meet.
+I used GitHub and Jekyll to build my website, update my academic profile, and connect my professional accounts.
 
 ## What I learned
 
-- **Practice in costume.** Moves that are easy in a T-shirt are much harder with a giant husky head on.
-- **Plan for the weather.** It was 85°F on the field, so water breaks between quarters were a must.
-- **The crowd follows your energy.** When I got the student section going, the rest of the stadium joined in.
-
-> "Spirit is contagious. Someone just has to start it." — a wise cheer coach
+- **GitHub is more than a code repository.** It can also serve as a platform for sharing academic work.
+- **Small changes matter.** Even a simple adjustment to an image or a line of code can improve a website's appearance.
+- **Learning by doing works.** I understood more by experimenting than by simply reading instructions.
 
 ## What I'd do next time
 
-1. Rehearse on the actual field, not just in the gym
-2. Coordinate the T-shirt cannon timing with the band
-3. Bring a spare pair of gloves
+I would spend more time understanding the website's structure before making changes. Moving forward, I plan to use this platform to share my experiences, research ideas, and findings from data analysis.
 
-Here's a photo from campus:
-
-<img src="{{ '/assets/images/victor-e-pride.jpg' | relative_url }}" width="60%" alt="Victor E. Huskie in front of the NIU letters">
-
-Want to see how this post was written? Open `_portfolio/BP-1.md` on GitHub. It uses headings, **bold text**, lists, a quote, an image, and a [link](https://www.markdownguide.org/cheat-sheet/). You can copy any of them into your own posts.
+*There is always something new to learn, and this website is one more step in that direction.*
