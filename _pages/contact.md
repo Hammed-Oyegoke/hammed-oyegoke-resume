@@ -7,4 +7,4 @@ permalink: /contact/
 ---
 # Contact me
 ### Email
-Email me at `Z2108376@students.niu.edu`
+Email me at `Z2108376 [at] students [dot] niu [dot] edu`
