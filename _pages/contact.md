@@ -7,4 +7,4 @@ permalink: /contact/
 ---
 # Contact me
 ### Email
-Email me at `victor.e.huskie@example.edu` (fictional)
+Email me at `Z2108376@students.niu.edu`
